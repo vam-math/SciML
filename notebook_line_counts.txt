@@ -1,0 +1,7 @@
+Lines of code by notebook
+Counted from code cells only. "Lines" includes comments and blank lines. "Executable" excludes blank lines and comment lines.
+
+notebook                            lines  executable
+01_z_test_water_quality.ipynb         145         123
+
+total                                 145         123
