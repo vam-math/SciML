@@ -3,5 +3,7 @@ Counted from code cells only. "Lines" includes comments and blank lines. "Execut
 
 notebook                            lines  executable
 01_z_test_water_quality.ipynb         145         123
+02_timezone_conversion_hvac.ipynb     171         136
+03_wetbulb_cooling_tower.ipynb        141         123
 
-total                                 145         123
+total                                 457         382
